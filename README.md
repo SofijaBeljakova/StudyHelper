@@ -16,7 +16,7 @@ Projekt on läbi viidud **kohandatud Solo-Kanban** metoodika järgi (koos MVP-it
 **Miks just see metoodika sobib?**
 * **Üks arendaja:** Klassikalise Scrumi tseremooniad muutuvad üksi tehes formaalsuseks. Kanban keskendub töövoole (*To Do → In Progress → Done*) ja piirab korraga pooleli olevate ülesannete arvu (WIP-limiit).
 * **Paindlikkus algajale:** Kuna backendi ja andmebaasi (CORS, API päringud, SQL) ühendamise ajakulu on raske täpselt ennustada, võimaldab Kanban liigutada teisejärgulised funktsioonid (kustutamine, unikaalsed ID-d, kasutajakontod) sujuvalt backlog'i, ilma et kogu plaan laguneks.
-* **Fookus MVP-le:** Esmalt luuakse töötav põhifunktsioon (loomine → salvestamine → kuvamine) ja alles seejärel lisafunktsioonid[cite: 1, 2, 3].
+* **Fookus MVP-le:** Esmalt luuakse töötav põhifunktsioon (loomine → salvestamine → kuvamine) ja alles seejärel lisafunktsioonid.
 
 ---
 
@@ -27,7 +27,7 @@ Kuna tegemist on individuaalse õppeprojektiga, täidab üks liige kõiki metood
 | :--- | :--- | :--- |
 | **Sofija Beljakova** | **Product Owner** | Määrab MVP piirid, prioriteedid ja backlog'i sisu. |
 | **Sofija Beljakova** | **Scrum Master / Flow Coordinator** | Haldab projektitahvlit, jälgib takistusi (*blockers*) ja viib läbi retrospektiive. |
-| **Sofija Beljakova** | **Arendaja & Testija (Dev/QA)** | Frontend (HTML/CSS/JS), Backend (Java Spring Boot), andmebaas (H2/SQL), testimine ja Git-commit'id[cite: 1, 2]. |
+| **Sofija Beljakova** | **Arendaja & Testija (Dev/QA)** | Frontend (HTML/CSS/JS), Backend (Java Spring Boot), andmebaas (H2/SQL), testimine ja Git-commit'id. |
 
 ---
 
@@ -49,7 +49,7 @@ Töö käik on jälgitav projektihaldustarkvaras (**Trello / GitHub Projects**),
 Üks lugu loetakse valminuks, kui:
 1. Kood on laetud Giti repositooriumisse (`main` harusse).
 2. Kasutajaliides on selge ja arusaadav.
-3. Põhifunktsioon töötab käsitsi testimisel ilma kriitiliste vigadeta[cite: 1, 2].
+3. Põhifunktsioon töötab käsitsi testimisel ilma kriitiliste vigadeta
 
 ---
 
@@ -59,18 +59,18 @@ Töö käik on jälgitav projektihaldustarkvaras (**Trello / GitHub Projects**),
 * **Tehtud:** Põhiline HTML/CSS paigutus ja kaartide loomise vorm.
 * **Käimas:** Kaartide salvestamine (algul *localStorage*, seejärel üleminek andmebaasile) ja kustutamise loogika planeerimine.
 * **Takistused:** Kustutamisnupu testimisel kustus vale kaart unikaalsete ID-de puudumise tõttu.
-* **Otsus / Muutus:** Kustutamise funktsioon lükati tagasi Backlog'i, et keskenduda esmalt stabiilsele salvestamisele andmebaasi[cite: 2].
-
+* **Otsus / Muutus:** Kustutamise funktsioon lükati tagasi Backlog'i, et keskenduda esmalt stabiilsele salvestamisele andmebaasi
+* 
 ### Standup 2 (Backend ja andmebaasi ühendamine)
 * **Tehtud:** Java Spring Boot backend ühendatud H2 andmebaasiga; kaardid püsivad alles pärast lehe värskendamist.
 * **Käimas:** Frontendi JavaScripti (`fetch`) ühendamine REST API otspunktidega (`GET` / `POST /api/cards`).
 * **Takistused:** Risk CORS-i piirangute tekkeks erinevate portide vahel.
-* **Otsus / Muutus:** Kasutada Spring Booti `@CrossOrigin` annotatsiooni ja hoida fookus MVP-l (ei lisata disainiefekte enne API toimimist)[cite: 2].
+* **Otsus / Muutus:** Kasutada Spring Booti `@CrossOrigin` annotatsiooni ja hoida fookus MVP-l (ei lisata disainiefekte enne API toimimist)
 
 ### Sprindi ülevaade (*Review*) ja retrospektiiv (*Retrospective*)
 * **Mis läks hästi:** MVP põhistsenaarium (kaardi loomine ja andmete püsivus) on selgelt piiritletud ja realiseeritud.
 * **Mis oli keeruline:** Üksi töötades võttis andmebaasi ja CORS-i vigade silumine oodatust rohkem aega.
-* **Mida muutsime:** Lisasime range WIP-piirangu (korraga 1 põhiülesanne `In Progress` veerus) ja hoidsime lisafunktsioonid (kustutamine, muutmine) eraldi tulevaste iteratsioonide all[cite: 1, 2, 3].
+* **Mida muutsime:** Lisasime range WIP-piirangu (korraga 1 põhiülesanne `In Progress` veerus) ja hoidsime lisafunktsioonid (kustutamine, muutmine) eraldi tulevaste iteratsioonide all
 
 ---
 
