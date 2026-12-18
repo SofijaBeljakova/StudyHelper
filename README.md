@@ -76,8 +76,6 @@ Töö käik on jälgitav projektihaldustarkvaras (**Trello / GitHub Projects**),
 
 ## 5. Lingid ja ekraanipildid
 * **Giti repositoorium:** `https://github.com/SofijaBeljakova/StudyHelper.git`
-* **Projektihaldus (Board / Backlog):** `[Lisa siia Trello või GitHub Projects link]`
+* **Projektihaldus (Board / Backlog):** `https://github.com/users/SofijaBeljakova/projects/3`
 
-### Ekraanipildid
-* *[Lisa ekraanipilt 1: Backlog koos kasutajalugude ja hinnangutega]*
-* *[Lisa ekraanipilt 2: Kanban tahvel (To Do / In Progress / Done)]*
+
