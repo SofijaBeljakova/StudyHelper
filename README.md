@@ -1,38 +1,35 @@
-# StudyHelper
-Agile Project
-
- # StudyHelper (StudyBuddy) — Agiilne Tarkvaraprojekt
+# StudyHelper — Agiilne Tarkvaraprojekt
 
 ## Projekti kirjeldus
-* **Eesmärk:** Lihtne veebirakendus tudengitele ja õppijatele digitaalsete mälukaartide (*flashcards*) loomiseks ja haldamiseks.
-* **Probleem:** Õppematerjalid on tihti laiali ning paberkaartide tegemine on aeglane. StudyHelper võimaldab salvestada küsimused ja vastused andmebaasi, et need ei kaoks lehe värskendamisel.
-* **Tehnoloogiad:** HTML, CSS, JavaScript (frontend), Java Spring Boot (backend), H2 / SQL (andmebaas)
+- **Eesmärk:** Lihtne veebirakendus tudengitele ja õppijatele digitaalsete mälukaartide (*flashcards*) loomiseks ja haldamiseks.
+- **Probleem:** Õppematerjalid on tihti laiali ning paberkaartide tegemine on aeglane. StudyHelper võimaldab salvestada küsimused ja vastused andmebaasi, et need ei kaoks lehe värskendamisel.
+- **Tehnoloogiad:** HTML, CSS, JavaScript (frontend), Java Spring Boot (backend), H2 / SQL (andmebaas)
 
 ---
 
 ## 1. Valitud metoodika ja põhjendus
-Projekt on läbi viidud **kohandatud Solo-Kanban** metoodika järgi (koos MVP-iteratsioonide elementidega).
+Viisin projekti läbi **kohandatud Solo-Kanban** metoodika järgi (koos MVP-iteratsioonide elementidega).
 
-**Miks just see metoodika sobib?**
-* **Üks arendaja:** Klassikalise Scrumi tseremooniad muutuvad üksi tehes formaalsuseks. Kanban keskendub töövoole (*To Do → In Progress → Done*) ja piirab korraga pooleli olevate ülesannete arvu (WIP-limiit).
-* **Paindlikkus algajale:** Kuna backendi ja andmebaasi (CORS, API päringud, SQL) ühendamise ajakulu on raske täpselt ennustada, võimaldab Kanban liigutada teisejärgulised funktsioonid (kustutamine, unikaalsed ID-d, kasutajakontod) sujuvalt backlog'i, ilma et kogu plaan laguneks.
-* **Fookus MVP-le:** Esmalt luuakse töötav põhifunktsioon (loomine → salvestamine → kuvamine) ja alles seejärel lisafunktsioonid.
+**Miks just see metoodika mulle sobib?**
+- **Üks arendaja:** Klassikalise Scrumi tseremooniad muutuvad üksi tehes formaalsuseks. Kanban keskendub töövoole (*To Do → In Progress → Done*) ja piirab korraga pooleli olevate ülesannete arvu (WIP-limiit).
+- **Paindlikkus algajale:** Kuna backendi ja andmebaasi (CORS, API päringud, SQL) ühendamise ajakulu on raske täpselt ennustada, võimaldas Kanban mul liigutada teisejärgulised funktsioonid (kustutamine, unikaalsed ID-d, kasutajakontod) sujuvalt backlog'i, ilma et kogu plaan oleks lagunenud.
+- **Fookus MVP-le:** Esmalt lõin töötava põhifunktsiooni (loomine → salvestamine → kuvamine) ja alles seejärel lisasin või planeerisin lisafunktsioone.
 
 ---
 
 ## 2. Tiimiliikmed ja rollid
-Kuna tegemist on individuaalse õppeprojektiga, täidab üks liige kõiki metoodika rolle:
+Kuna tegemist on individuaalse õppeprojektiga, täidan kõiki metoodika rolle üksi:
 
 | Liige | Metoodika roll | Vastutusala |
 | :--- | :--- | :--- |
-| **Sofija Beljakova** | **Product Owner** | Määrab MVP piirid, prioriteedid ja backlog'i sisu. |
-| **Sofija Beljakova** | **Scrum Master / Flow Coordinator** | Haldab projektitahvlit, jälgib takistusi (*blockers*) ja viib läbi retrospektiive. |
-| **Sofija Beljakova** | **Arendaja & Testija (Dev/QA)** | Frontend (HTML/CSS/JS), Backend (Java Spring Boot), andmebaas (H2/SQL), testimine ja Git-commit'id. |
+| **Sofija Beljakova** | **Product Owner** | Määran MVP piirid, prioriteedid ja backlog'i sisu. |
+| **Sofija Beljakova** | **Scrum Master / Flow Coordinator** | Haldan projektitahvlit, jälgin takistusi (*blockers*) ja viin läbi retrospektiive. |
+| **Sofija Beljakova** | **Arendaja & Testija (Dev/QA)** | Teostan frontendi (HTML/CSS/JS), backendi (Java Spring Boot), andmebaasi (H2/SQL), testimise ja Git-commit'id. |
 
 ---
 
 ## 3. Projektihaldus: Backlog, kasutajalood, hinnangud ja tahvel
-Töö käik on jälgitav projektihaldustarkvaras (**GitHub Projects**), kus on veerud: `Backlog`, `To Do`, `In Progress`, `Done`.
+Minu töö käik on jälgitav projektihaldustarkvaras (**GitHub Projects**), kus on veerud: `Backlog`, `To Do`, `In Progress`, `Done`.
 
 ### Kasutajalood ja hinnangud (kokku ~21 tundi)
 | ID | Kasutajalugu / Ülesanne | Hinnang | Staatus |
@@ -43,34 +40,34 @@ Töö käik on jälgitav projektihaldustarkvaras (**GitHub Projects**), kus on v
 | **US-3** | Kasutajana tahan kaarte kustutada unikaalse ID alusel, et hoida nimekiri korras. | Backlog | To Do / Future |
 | **US-4** | Kasutajana tahan olemasolevaid kaarte muuta. | Backlog | Future |
 
-*\*Hinnangud põhinevad esialgsel ajaplaanil (~21 h).*
+*\*Hinnangud põhinevad minu esialgsel ajaplaanil (~21 h).*
 
 ### Valmis-definitsioon (*Definition of Done*)
-Üks lugu loetakse valminuks, kui:
-1. Kood on laetud Giti repositooriumisse (`main` harusse).
+Loen ühe loo valminuks, kui:
+1. Olen koodi laadinud Giti repositooriumisse (`main` harusse).
 2. Kasutajaliides on selge ja arusaadav.
-3. Põhifunktsioon töötab käsitsi testimisel ilma kriitiliste vigadeta
+3. Põhifunktsioon töötab käsitsi testimisel ilma kriitiliste vigadeta.
 
 ---
 
 ## 4. Töö käik: Standupid, ülevaated ja retrospektiivid
 
 ### Standup 1 (Algusetapp)
-* **Tehtud:** Põhiline HTML/CSS paigutus ja kaartide loomise vorm.
-* **Käimas:** Kaartide salvestamine (algul *localStorage*, seejärel üleminek andmebaasile) ja kustutamise loogika planeerimine.
-* **Takistused:** Kustutamisnupu testimisel kustus vale kaart unikaalsete ID-de puudumise tõttu.
-* **Otsus / Muutus:** Kustutamise funktsioon lükati tagasi Backlog'i, et keskenduda esmalt stabiilsele salvestamisele andmebaasi
-* 
-### Standup 2 (Backend ja andmebaasi ühendamine)
-* **Tehtud:** Java Spring Boot backend ühendatud H2 andmebaasiga; kaardid püsivad alles pärast lehe värskendamist.
-* **Käimas:** Frontendi JavaScripti (`fetch`) ühendamine REST API otspunktidega (`GET` / `POST /api/cards`).
-* **Takistused:** Risk CORS-i piirangute tekkeks erinevate portide vahel.
-* **Otsus / Muutus:** Kasutada Spring Booti `@CrossOrigin` annotatsiooni ja hoida fookus MVP-l (ei lisata disainiefekte enne API toimimist)
+- **Tehtud:** Lõin põhilise HTML/CSS paigutuse ja kaartide loomise vormi.
+- **Käimas:** Tegelen kaartide salvestamisega (algul *localStorage*, seejärel üleminek andmebaasile) ja planeerin kustutamise loogikat.
+- **Takistused:** Kustutamisnupu testimisel kustus vale kaart unikaalsete ID-de puudumise tõttu.
+- **Otsus / Muutus:** Lükkasin kustutamise funktsiooni tagasi Backlog'i, et keskenduda esmalt stabiilsele salvestamisele andmebaasi.
 
-### Sprindi ülevaade (*Review*) ja retrospektiiv (*Retrospective*)
-* **Mis läks hästi:** MVP põhistsenaarium (kaardi loomine ja andmete püsivus) on selgelt piiritletud ja realiseeritud.
-* **Mis oli keeruline:** Üksi töötades võttis andmebaasi ja CORS-i vigade silumine oodatust rohkem aega.
-* **Mida muutsime:** Lisasime range WIP-piirangu (korraga 1 põhiülesanne `In Progress` veerus) ja hoidsime lisafunktsioonid (kustutamine, muutmine) eraldi tulevaste iteratsioonide all
+### Standup 2 (Backend ja andmebaasi ühendamine)
+- **Tehtud:** Ühendasin Java Spring Boot backendi H2 andmebaasiga; kaardid püsivad alles pärast lehe värskendamist.
+- **Käimas:** Ühendan frontendi JavaScripti (`fetch`) REST API otspunktidega (`GET` / `POST /api/cards`).
+- **Takistused:** Risk CORS-i piirangute tekkeks erinevate portide vahel.
+- **Otsus / Muutus:** Otsustasin kasutada Spring Booti `@CrossOrigin` annotatsiooni ja hoida fookuse MVP-l (ma ei lisa disainiefekte enne API toimimist).
+
+### Sprindi ülevaade ja retrospektiiv 
+- **Mis läks hästi:** Piiritlesin ja realiseerisin selgelt MVP põhistsenaariumi (kaardi loomine ja andmete püsivus).
+- **Mis oli keeruline:** Üksi töötades võttis andmebaasi ja CORS-i vigade silumine oodatust rohkem aega.
+- **Mida muutsin:** Lisasin range WIP-piirangu (korraga 1 põhiülesanne `In Progress` veerus) ja hoidsin lisafunktsioonid (kustutamine, muutmine) eraldi tulevaste iteratsioonide all.
 
 ---
 
