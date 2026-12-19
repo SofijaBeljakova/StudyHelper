@@ -42,7 +42,7 @@ Minu töö käik on jälgitav projektihaldustarkvaras (**GitHub Projects**), kus
 
 *\*Hinnangud põhinevad minu esialgsel ajaplaanil (~21 h).*
 
-### Valmis-definitsioon (*Definition of Done*)
+### Valmis-definitsioon 
 Loen ühe loo valminuks, kui:
 1. Olen koodi laadinud Giti repositooriumisse (`main` harusse).
 2. Kasutajaliides on selge ja arusaadav.
