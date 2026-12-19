@@ -32,7 +32,7 @@ Kuna tegemist on individuaalse õppeprojektiga, täidab üks liige kõiki metood
 ---
 
 ## 3. Projektihaldus: Backlog, kasutajalood, hinnangud ja tahvel
-Töö käik on jälgitav projektihaldustarkvaras (**Trello / GitHub Projects**), kus on veerud: `Backlog`, `To Do`, `In Progress`, `Done`.
+Töö käik on jälgitav projektihaldustarkvaras (**GitHub Projects**), kus on veerud: `Backlog`, `To Do`, `In Progress`, `Done`.
 
 ### Kasutajalood ja hinnangud (kokku ~21 tundi)
 | ID | Kasutajalugu / Ülesanne | Hinnang | Staatus |
